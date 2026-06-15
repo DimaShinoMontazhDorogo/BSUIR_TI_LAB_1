@@ -1,0 +1,6 @@
+C:\Users\sorok\OneDrive\Рабочий стол\ЛАБА_ТИ_1\CipherApp\bin\Debug\CipherApp.exe
+C:\Users\sorok\OneDrive\Рабочий стол\ЛАБА_ТИ_1\CipherApp\bin\Debug\CipherApp.pdb
+C:\Users\sorok\OneDrive\Рабочий стол\ЛАБА_ТИ_1\CipherApp\obj\Debug\CipherApp.csproj.AssemblyReference.cache
+C:\Users\sorok\OneDrive\Рабочий стол\ЛАБА_ТИ_1\CipherApp\obj\Debug\CipherApp.csproj.CoreCompileInputs.cache
+C:\Users\sorok\OneDrive\Рабочий стол\ЛАБА_ТИ_1\CipherApp\obj\Debug\CipherApp.exe
+C:\Users\sorok\OneDrive\Рабочий стол\ЛАБА_ТИ_1\CipherApp\obj\Debug\CipherApp.pdb
